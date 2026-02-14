@@ -1,0 +1,2 @@
+imgkit>=1.2.0
+html2image>=2.0.0

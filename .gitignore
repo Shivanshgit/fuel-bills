@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Output
+out/
+fuel_bills_*/
+*.png
+*.html
+
+# OS
+.DS_Store
